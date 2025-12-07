@@ -60,6 +60,20 @@ export default defineConfig({
     //   use: { ...devices['iPhone 12'] },
     // },
 
+    /* Custom viewport sizes */
+    {
+      name: 'Desktop 1920x1080',
+      use: { ...devices['Desktop Chrome'], viewport: { width: 1920, height: 1080 } },
+    },
+    {
+      name: 'Tablet iPad',
+      use: { ...devices['iPad'] },
+    },
+    {
+      name: 'Custom Mobile 375x667',
+      use: { ...devices['Desktop Chrome'], viewport: { width: 375, height: 667 } },
+    },
+
     /* Test against branded browsers. */
     // {
     //   name: 'Microsoft Edge',
